@@ -1,37 +1,25 @@
-# Lucida - Вики
+# Lucida - Wiki
 
-Lucida — это простой язык программирования, предназначенный для создания графических приложений и работы с основными конструкциями программирования, такими как переменные, условные операторы, циклы и графика. В этом разделе вы найдете подробную информацию о синтаксисе, функциях и примерах использования языка.
-
----
-
-## Содержание
-
-- [Основные концепты](#основные-концепты)
-  - [Переменные](#переменные)
-  - [Операции с переменными](#операции-с-переменными)
-- [Условные операторы](#условные-операторы)
-- [Циклы](#циклы)
-  - [Цикл `while`](#цикл-while)
-  - [Цикл `for`](#цикл-for)
-- [Графика и окна](#графика-и-окна)
-  - [Создание окна](#создание-окна)
-  - [Рисование текста в окне](#рисование-текста-в-окне)
-  - [Создание объектов](#создание-объектов)
-  - [Установка иконки окна](#установка-иконки-окна)
-- [Команды и функции](#команды-и-функции)
-- [Примеры программ](#примеры-программ)
-- [Цвета](#цвета)
+Lucida is a simple programming language designed for creating graphical applications and working with basic programming constructs such as variables, conditional statements, loops, and graphics. In this section, you'll find detailed information about the syntax, functions, and examples of using the language.
 
 ---
 
-## Основные концепты
+## Contents
 
-### Переменные
+- [Basic Concepts](#basic-concepts)
+  - [Variables](#variables)
+  - [Operations with Variables](#operations-with-variables)
+- [Conditional Statements](#conditional-statements)
+- [Loops](#loops)
+  - [`while` Loop](#while-loop)
+  - [`for` Loop](#for-loop)
+- [Graphics and Windows](#graphics-and-windows)
+  - [Creating a Window](#creating-a-window)
+  - [Drawing Text in a Window](#drawing-text-in-a-window)
+  - [Creating Objects](#creating-objects)
+  - [Setting Window Icon](#setting-window-icon)
+- [Commands and Functions](#commands-and-functions)
+- [Example Programs](#example-programs)
+- [Colors](#colors)
 
-Переменные в языке Lucida не требуют ключевого слова для объявления. Просто присвойте значение переменной:
-
-```lucida
-name = "Lucida"
-age = 10
-pi = 3.14
-
+---
